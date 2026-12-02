@@ -1,4 +1,7 @@
-
+<!-- ============================================================
+  README DE PERFIL - troque tudo que estiver entre [COLCHETES] e brunoguimaraesf
+  Salve como README.md num repositorio PUBLICO com o MESMO nome do seu usuario
+============================================================= -->
 
 <h1 align="center">olá, eu sou o Bruno Gabriel!</h1>
 
@@ -14,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0F81FF&center=true&vCenter=true&width=650&lines=AI+Engineering;Desenvolvimento+de+Software;Agentes+de+IA+e+LLMs;Análise+de+Dados;Construindo+soluções+úteis+e+confiáveis" alt="Typing SVG" />
+  <a href="https://github.com/brunoguimaraesf">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0F81FF&center=true&vCenter=true&width=650&lines=AI+Engineering;Desenvolvimento+de+Software;Agentes+de+IA+e+LLMs;An%C3%A1lise+de+Dados;Construindo+solu%C3%A7%C3%B5es+%C3%BAteis+e+confi%C3%A1veis" alt="Typing SVG" />
   </a>
 </p>
 
@@ -143,6 +146,7 @@
   <img src="https://img.shields.io/badge/Trabalho_em_Equipe-0F81FF?style=for-the-badge" />
 </p>
 
+<!-- Apague os badges que voce nao usa de verdade. Mais icones: https://shields.io e https://simpleicons.org -->
 
 ---
 
@@ -151,14 +155,14 @@
 <table>
   <tr>
     <td colspan="2" valign="top" align="center">
-      <img src="./logo-sigauto.png" width="110" alt="Logo SIGAuto" /><br>
+      <img src="./LOGO SIGAUTO.png width="110" alt="Logo SIGAuto" /><br>
       <h3>SIGAuto - Sistema Inteligente de Gestão Automotiva</h3>
       <p>Sistema que ajuda pequenas oficinas mecânicas a se organizarem e a tomarem decisões com base em dados: controle de clientes, veículos e serviços, com análise inteligente do negócio.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       <br><br>
+      <a href="https://github.com/brunoguimaraesf/SIGAuto">repositório</a>
     </td>
   </tr>
 </table>
-
