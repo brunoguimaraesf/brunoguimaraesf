@@ -155,7 +155,7 @@
 <table>
   <tr>
     <td colspan="2" valign="top" align="center">
-      <img src="./LOGO SIGAUTO.png width="110" alt="Logo SIGAuto" /><br>
+      <img src="LOGO SIGAUTO.png" alt="Logo SIGAuto" /><br>
       <h3>SIGAuto - Sistema Inteligente de Gestão Automotiva</h3>
       <p>Sistema que ajuda pequenas oficinas mecânicas a se organizarem e a tomarem decisões com base em dados: controle de clientes, veículos e serviços, com análise inteligente do negócio.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
