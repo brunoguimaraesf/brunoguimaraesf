@@ -158,20 +158,7 @@
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       <br><br>
-      <a href="https://github.com/brunoguimaraesf/SIGAuto">repositório</a>
     </td>
   </tr>
 </table>
 
----
-
-## stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunoguimaraesf&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=0D1117&title_color=0F81FF" alt="linguagens" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brunoguimaraesf&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=0F81FF&icon_color=0F81FF" alt="stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=brunoguimaraesf&theme=dark&hide_border=true&background=0D1117&ring=0F81FF&fire=0F81FF&currStreakLabel=0F81FF" alt="streak" />
-</p>
