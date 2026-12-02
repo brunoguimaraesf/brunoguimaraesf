@@ -1,9 +1,9 @@
 
+
 <h1 align="center">olá, eu sou o Bruno Gabriel!</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bruno-gabriel-guimarães-4a9189237"><img src="https://img.shields.io/badge/LINKEDIN-0F81FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:bruno.gabriel.guima@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F81FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/bruno-gabriel-guimar%C3%A3es-4a9189237"><img src="https://img.shields.io/badge/LINKEDIN-0F81FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=brunoguimaraesf&label=VISITAS&style=for-the-badge&color=0F81FF" alt="Visitas" />
 </p>
 
@@ -143,7 +143,6 @@
   <img src="https://img.shields.io/badge/Trabalho_em_Equipe-0F81FF?style=for-the-badge" />
 </p>
 
-<!-- Apague os badges que voce nao usa de verdade. Mais icones: https://shields.io e https://simpleicons.org -->
 
 ---
 
@@ -151,7 +150,8 @@
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td colspan="2" valign="top" align="center">
+      <img src="./logo-sigauto.png" width="110" alt="Logo SIGAuto" /><br>
       <h3>SIGAuto - Sistema Inteligente de Gestão Automotiva</h3>
       <p>Sistema que ajuda pequenas oficinas mecânicas a se organizarem e a tomarem decisões com base em dados: controle de clientes, veículos e serviços, com análise inteligente do negócio.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
